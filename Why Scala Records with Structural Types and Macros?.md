@@ -1,6 +1,3 @@
-Why Scala Records with Structural Types and Macros?
-===================================================
-
 Ideally, record types in Scala would satisfy the following requirements:
  + Fields should be named
  + Fields should be accessed with a path (e.g., `person.country.state`)
