@@ -58,6 +58,6 @@ We are not very proud of using structural types and macros to achieve our goals.
 Therefore, we are looking for a solution that would satisfy all the requirements for records, and does not require the use of structural types and macros. Until such solution is found Scala Records should serve their purpose to simplify access to structured data and to flush-out users' requirements.
 
 
-[hmap-perf]: https://github.com/scala-records/scala-records.wiki/raw/master/hmap-compiletime.png
+[hmap-perf]: https://github.com/scala-records/scala-records/wiki/hmap-compiletime.png
 [shapeless-records]: https://github.com/milessabin/shapeless/blob/master/core/src/main/scala/shapeless/records.scala
 [whitebox-macros]: http://docs.scala-lang.org/overviews/macros/blackbox-whitebox.html
