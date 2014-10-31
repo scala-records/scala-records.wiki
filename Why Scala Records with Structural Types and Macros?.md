@@ -3,7 +3,7 @@ Ideally, record types in Scala would satisfy the following requirements:
  + Fields should be accessed with a path (e.g., `person.country.state`)
  + Auto-completion in the IDEs should work
  + Records should report actionable error messages
- + Record types should least upper bounds (LUB) properly
+ + Record types should have least upper bounds (LUB) independent on the order of their fields 
  + Record types should be printed in a comprehensible manner
  + Records programs should compile and execute quickly
 
