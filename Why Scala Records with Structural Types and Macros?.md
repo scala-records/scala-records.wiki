@@ -13,17 +13,17 @@ Scala Records are represented by structural types in which every method is a mac
 Structural types are printed nicely, auto-completion works, and they are accessed with a path. Macros in the
 method implementation take care of specialization and presenting actionable error messages. Although, they satisfy most of the above mentioned requirements, their drawback is that all operations on records are calls to [whitebox macros](whitebox-macros).
 
-## Why not `HMap`s?
+## Why not shapeless Records?
 
 The first thing that came to mind, with respect to the requirements, were the
-[shapeless records](shapeless-records) that are based on `HMap`s. We evaluated
+[shapeless records][shapeless-records] that are based on `HList`s. We evaluated
 them and found the following:
- + Compilation time of `HMaps` grows exponentially with the number of fields:
- ![Compilation time of HMaps][hmap-perf]
+ + Compilation time grows exponentially with the number of fields:
+ ![Compilation time of shapeless records][hmap-perf]
 
- + Auto-completion does not work as field information is stored in the types.
+ + Auto-completion does not work as field information is stored in the types
 
- + Types of `HMap`s are not printed nicely: *i)* they are not printed in an infix position, *ii)* they are printed with prefixes. Here is an example:
+ + Types of are not printed nicely: *i)* they are not printed in an infix position, *ii)* they are printed with prefixes. Here is an example:
  ```scala
  scala> ("name" ->> "Hannah") :: ("age" ->> 30) :: HNil
  res0: shapeless.::[String with shapeless.labelled.KeyTag[String("name"),String],
@@ -51,7 +51,7 @@ them and found the following:
 ## Towards a Solution That is Type-Based and Satisfies all the Requirements
 
 We are not very proud of using structural types and macros to achieve our goals.
-Therefore, we are looking for a solution that would satisfy all the requirements for records, and does not require the use of structural types and macros. Until such solution is found Scala Records should serve their purpose to simplify access to structured data and to flush-out users' requirements.
+Therefore, we are looking for a solution that would satisfy all the requirements for records, and does not require the use of structural types and macros. Until such solution is found Scala Records should serve their purpose to simplify access to structured data and to flesh-out users' requirements.
 
 
 [hmap-perf]: https://github.com/scala-records/scala-records/wiki/hmap-compiletime.png
