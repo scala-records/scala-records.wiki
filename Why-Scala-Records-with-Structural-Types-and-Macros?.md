@@ -18,7 +18,7 @@ method implementation take care of specialization and presenting actionable erro
 The first thing that came to mind, with respect to the requirements, were the
 [shapeless records][shapeless-records] that are based on `HList`s. We evaluated
 them and found the following:
- + Compilation time grows exponentially with the number of fields:
+ + [In benchmarks](https://github.com/scala-records/scala-records-benchmarks), compilation time grows exponentially with the number of fields:
  ![Compilation time of shapeless records][hmap-perf]
 
  + Auto-completion does not work as field information is stored in the types
